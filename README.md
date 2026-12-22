@@ -4,7 +4,7 @@ Premiere Pro için Türkçe kurgu eklentisi. Altyazı yazar, sessizlikleri keser
 
 ### [⬇ Son sürümü indir](https://github.com/hznefihz/nefi-fx/releases/latest)
 
-Windows için `NefiFX_Win.zip`, Mac için `NefiFX_Mac.zip`.
+Windows için `NefiFX_Win.zip`, Mac için `NefiFX.zxp`. Kurulum adımları [aşağıda](#kurulum).
 
 ![Nef'i FX paneli: Altyazı ve Ek sekmeleri](panel.png)
 
@@ -72,9 +72,22 @@ Kes, Dolgu ve Reels sekansın **kopyasında** çalışır, orijinaline dokunmaz.
 3. Premiere Pro'yu kapatıp aç: **Window > Extensions > Nef'i FX**
 
 ### Mac
-1. `NefiFX_Mac.zip` dosyasını indir ve çift tıklayıp çıkar.
-2. İnternet açıkken `Kur.command` dosyasına çift tıkla, eksik programları kendisi indirir. macOS engellerse **Sistem Ayarları > Gizlilik ve Güvenlik > Yine de Aç**.
+1. Ücretsiz [ZXP Installer](https://aescripts.com/learn/zxp-installer/) uygulamasını indirip kur. Bir kez gerekir.
+2. [`NefiFX.zxp`](https://github.com/hznefihz/nefi-fx/releases/latest/download/NefiFX.zxp) dosyasını indir ve ZXP Installer penceresine sürükle.
 3. Premiere Pro'yu kapatıp aç: **Window > Extensions > Nef'i FX**
+
+İlk açılışta panel gereken programları kendisi indirir, üstte ilerlemesi görünür. İnternet açık olsun ve bitene kadar paneli kapatma.
+
+<details>
+<summary>Panel açılmıyorsa ya da boş geliyorsa</summary>
+
+**Terminal**'i aç, şu satırı yapıştırıp Enter'a bas. Eklentiyi baştan kurar. Bitince Premiere'i kapatıp aç.
+
+```
+cd /tmp && curl -fLo nefi.zip https://github.com/hznefihz/nefi-fx/releases/latest/download/NefiFX_Mac.zip && unzip -oq nefi.zip && bash NefiFX/Kur.command
+```
+
+</details>
 
 **Gerekenler:** Premiere Pro 2019 veya yenisi, Windows 10/11 ya da macOS 11 ve üstü.
 
