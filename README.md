@@ -39,7 +39,7 @@ Adım adım anlatım [aşağıda](#kurulum).
 | **Reels** | Sekansın dikey kopyasını açar (9:16, 4:5, 1:1) ve konuşan kişiyi takip eder. |
 | **Zoom** | Sesin yükseldiği vurgulu cümlelerde görüntüye yakınlaşır. |
 | **Sarsıntı** | Sarsıntılı yerleri bulur, kontrol etmen için marker koyar. |
-| **İndir** | Linkteki videoyu ya da müziği indirip timeline'a koyar. Yalnızca kullanma hakkın olan içerikleri indir. |
+| **İndir** | YouTube'da arar, indirmeden izletir, seçtiğini indirip timeline'a koyar. YouTube, Instagram, TikTok ve X linkleriyle de çalışır. Yalnızca kullanma hakkın olan içerikleri indir. |
 
 ### Ek araçlar
 
