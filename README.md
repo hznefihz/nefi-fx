@@ -2,9 +2,12 @@
 
 Premiere Pro için Türkçe kurgu eklentisi. Altyazı yazar, sessizlikleri keser, müziğe marker koyar, yatay videoyu dikeye çevirir. Hepsi Premiere'in içinde, tek panelde.
 
-### [⬇ Son sürümü indir](https://github.com/hznefihz/nefi-fx/releases/latest)
+| Bilgisayarın | İndir | Sonra |
+|---|---|---|
+| **Windows** | [**⬇ Windows için indir**](https://github.com/hznefihz/nefi-fx/releases/latest/download/1-WINDOWS_NefiFX.zip) | Klasöre çıkar, `Kur.bat` dosyasını çalıştır |
+| **Mac** | [**⬇ Mac için indir**](https://github.com/hznefihz/nefi-fx/releases/latest/download/2-MAC_NefiFX.zxp) | [ZXP Installer](https://aescripts.com/learn/zxp-installer/) penceresine sürükle |
 
-Windows için `NefiFX_Win.zip`, Mac için `NefiFX.zxp`. Kurulum adımları [aşağıda](#kurulum).
+Adım adım anlatım [aşağıda](#kurulum).
 
 ![Nef'i FX paneli: Altyazı ve Ek sekmeleri](panel.png)
 
@@ -67,13 +70,13 @@ Kes, Dolgu ve Reels sekansın **kopyasında** çalışır, orijinaline dokunmaz.
 ## Kurulum
 
 ### Windows
-1. `NefiFX_Win.zip` dosyasını indir, sağ tıkla ve **Tümünü ayıkla**'yı seç.
+1. [Windows dosyasını](https://github.com/hznefihz/nefi-fx/releases/latest/download/1-WINDOWS_NefiFX.zip) indir, sağ tıkla ve **Tümünü ayıkla**'yı seç.
 2. `Kur.bat` dosyasına çift tıkla. Windows uyarı verirse **Ek bilgi > Yine de çalıştır**.
 3. Premiere Pro'yu kapatıp aç: **Window > Extensions > Nef'i FX**
 
 ### Mac
 1. Ücretsiz [ZXP Installer](https://aescripts.com/learn/zxp-installer/) uygulamasını indirip kur. Bir kez gerekir.
-2. [`NefiFX.zxp`](https://github.com/hznefihz/nefi-fx/releases/latest/download/NefiFX.zxp) dosyasını indir ve ZXP Installer penceresine sürükle.
+2. [Mac dosyasını](https://github.com/hznefihz/nefi-fx/releases/latest/download/2-MAC_NefiFX.zxp) indir ve ZXP Installer penceresine sürükle.
 3. Premiere Pro'yu kapatıp aç: **Window > Extensions > Nef'i FX**
 
 İlk açılışta panel gereken programları kendisi indirir, üstte ilerlemesi görünür. İnternet açık olsun ve bitene kadar paneli kapatma.
@@ -84,7 +87,7 @@ Kes, Dolgu ve Reels sekansın **kopyasında** çalışır, orijinaline dokunmaz.
 **Terminal**'i aç, şu satırı yapıştırıp Enter'a bas. Eklentiyi baştan kurar. Bitince Premiere'i kapatıp aç.
 
 ```
-cd /tmp && curl -fLo nefi.zip https://github.com/hznefihz/nefi-fx/releases/latest/download/NefiFX_Mac.zip && unzip -oq nefi.zip && bash NefiFX/Kur.command
+cd /tmp && curl -fLo nefi.zip https://github.com/hznefihz/nefi-fx/raw/main/yedek/NefiFX_Mac.zip && unzip -oq nefi.zip && bash NefiFX/Kur.command
 ```
 
 </details>
