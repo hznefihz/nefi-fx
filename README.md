@@ -1,6 +1,6 @@
 # Nef'iX
 
-Premiere Pro için Türkçe kurgu eklentisi. Altyazı yazar, sessizlikleri keser, müziğe marker koyar, yatay videoyu dikeye çevirir. Hepsi Premiere'in içinde, tek panelde.
+Premiere Pro için Türkçe kurgu eklentisi. Altyazı yazar, animasyonlu başlık koyar, sessizlikleri keser, renk düzeltir, yatay videoyu dikeye çevirir. Hepsi Premiere'in içinde, tek panelde.
 
 | Bilgisayarın | İndir | Sonra |
 |---|---|---|
@@ -17,7 +17,8 @@ Adım adım anlatım [aşağıda](#kurulum).
 
 | Sekme | Ne yapar |
 |---|---|
-| **Altyazı** | Konuşmayı dinler, altyazıyı yazar. Türkçe, İngilizce ve İspanyolca. Karaoke, vurgu, daktilo, neon gibi 74 görünüm var. Font, renk, kontur ve satırdaki kelime sayısı değişir; yaptığın değişiklik anında timeline'a yansır. Kendi stilini kaydedip paylaşabilirsin. Röportajda her konuşana ayrı renk verebilir. Çevirisini ikinci satır olarak ekler. |
+| **Altyazı** | Konuşmayı dinler, altyazıyı yazar. Türkçe, İngilizce ve İspanyolca. Karaoke, vurgu, daktilo, neon gibi 74 görünüm var. Font, renk, kontur ve satırdaki kelime sayısı değişir; yaptığın değişiklik anında timeline'a yansır. Kendi stilini kaydedip paylaşabilirsin. Röportajda her konuşana ayrı renk verebilir. Çevirisini ikinci satır olarak ekler. Alkışı ve gülmeyi konuşma saymaz, her videonun altyazısını hatırlar. |
+| **Yazı** | Başlık, unvan, tanıtım ve açıklama için 119 animasyonlu şablon; 33'ü kutulu. Animasyonunu panelde izlersin; yazıyı, fontu, renkleri, hızı ve hareketi değiştirirsin. |
 | **Kes** | İki seçeneği var. **Sessizlikler:** seçtiğin kliplerdeki sessiz yerleri keser. **Dolgu ve tekrar:** "ııı, şey, yani" gibi sözleri, kekelemeleri ve tekrar edilen cümleleri listeler, seçtiklerini keser. İstersen kesmeleri hafif yakınlaşarak gizler. |
 
 ### Müzik ve ses
@@ -25,7 +26,7 @@ Adım adım anlatım [aşağıda](#kurulum).
 | Sekme | Ne yapar |
 |---|---|
 | **Ritim** | Şarkının vuruşlarını ve ölçü başlarını yapay zekâyla bulur, timeline'a marker koyar. |
-| **Diz** | Seçtiğin videoların en temiz, sarsıntısız yerlerini marker'ların arasına dizer. Beğenmediğin planın yerine aynı klasörden temiz alternatifler gösterir. |
+| **Diz** | Seçtiğin videoların en temiz, sarsıntısız yerlerini marker'ların arasına dizer. Beğenmediğin planın yerine aynı klasörden temiz alternatifler gösterir. Kullandığın insert'i bir daha göstermez. |
 | **Müzik kıs** | Konuşma olan yerlerde müziği yumuşakça kısar. Müziğin ve konuşmanın kanalını sen seçersin. |
 | **Ses düzelt** | Gürültüyü yapay zekâyla azaltır, kısık ve bağıran yerleri eşitler. |
 | **Müzik** | Timeline oynarken bilgisayarda çalan müziği durdurur, sen durunca devam ettirir. |
@@ -34,20 +35,20 @@ Adım adım anlatım [aşağıda](#kurulum).
 
 | Sekme | Ne yapar |
 |---|---|
-| **Reels** | Sekansın dikey kopyasını açar (9:16, 4:5, 1:1) ve konuşan kişinin yüzünü takip eder; kadraj her karede yüzle birlikte hareket eder. Takip edilecek yüzü kendin de seçebilirsin, anime yüzü de olur. Sekans zaten dikeyse içindeki yatay videoları kareye büyütür. **Kısa bölümler bul** seçeneği uzun konuşmadan kısa video olabilecek bölümleri önerir, seçtiklerini dikey ve altyazılı ayrı sekanslar yapar. |
-| **Zoom** | Sesin yükseldiği vurgulu cümlelerde görüntüye yakınlaşır. |
-| **Sarsıntı** | Insert'leri tarar; hangisinin baştan sona temiz olduğunu, hangisinin hangi saniyelerini rahat kullanacağını gösterir. Pan, tilt ve yavaş hareketi sarsıntı saymaz. Yüksek kare hızlı titrek çekimde yavaşlatınca kurtulup kurtulmayacağını söyler. Timeline'da ya da Proje panelinde çalışır, istersen marker ve renk koyar. |
+| **Reels** | **Yüzü takip et:** videoyu 9:16, 4:5, 1:1, 16:9 ya da 21:9 yapar, kadraj her karede konuşan kişinin yüzüyle birlikte hareket eder. Takip edilecek yüzü kendin de seçebilirsin, anime yüzü de olur. **Kısa bölümler:** uzun konuşmadan kısa video olabilecek bölümleri önerir, seçtiklerini tek yeni sekansta aralıklı dizer. **Vurguda zoom:** sesin yükseldiği cümlelerde görüntüye yakınlaşır. |
+| **Renk** | 28 hazır görünüm ve Sony FX3 / FX30 Log çekimler için 12 görünüm. Önce ve sonrasını panelde gösterir. Otomatik düzeltir, klipleri birbirine benzetir. Lumetri Color kullanır. |
+| **Grafik** | Hareketi seçtiğin ya da çizdiğin eğriye göre yumuşatır, Premiere'e kare kare keyframe koyar. |
+| **Sarsıntı** | Insert'leri tarar; hangisinin baştan sona temiz olduğunu, hangisinin hangi saniyelerini rahat kullanacağını gösterir. Pan, tilt ve yavaş hareketi sarsıntı saymaz. Yüksek kare hızlı titrek çekimde yavaşlatınca kurtulup kurtulmayacağını söyler. Timeline'da ya da Proje panelinde çalışır, istersen marker ve renk koyar. Listeden tutup timeline'a sürükleyebilirsin. |
 | **İndir** | YouTube'da arar, indirmeden izletir, seçtiğini indirip timeline'a koyar. YouTube, Instagram, TikTok ve X linkleriyle de çalışır. Yalnızca kullanma hakkın olan içerikleri indir. |
 
 ### Ek araçlar
 
 <details>
-<summary><b>15 aracın tamamını gör</b></summary>
+<summary><b>14 aracın tamamını gör</b></summary>
 
 - **Toplu isim yazısı:** Ad ve unvan listesinden bütün isim yazılarını tek seferde koyar.
 - **Kare hızı doktoru:** Kare hızı değişen telefon ve ekran kayıtlarını sabit hıza çevirir.
 - **Çok kamera:** Kim konuşuyorsa o kameraya geçer. Herkesin mikrofonu ayrı değilse konuşanları seslerinden ayırır.
-- **Klip animasyonu:** Kliplere giriş ve çıkış animasyonu verir.
 - **İlerleme çubuğu:** Video boyunca dolan ince bir çubuk ekler.
 - **Ses efekti:** Kesmelere, zoom'lara ve önemli kelimelere efekt koyar.
 - **Kayıt eşle:** Kamerayla ayrı kaydedilen sesi hizalar.
@@ -62,7 +63,7 @@ Adım adım anlatım [aşağıda](#kurulum).
 
 </details>
 
-Kes ve Reels sekansın **kopyasında** çalışır, orijinaline dokunmaz. Yalnızca zaten dikey olan sekansta Reels klipleri yerinde düzenler. Paneldeki ↶ düğmesi eklentinin son işlemini geri alır.
+Kes ve Reels sekansın **kopyasında** çalışır, orijinaline dokunmaz. Yalnızca sekans zaten seçtiğin orandaysa Reels klipleri yerinde düzenler. Paneldeki ↶ düğmesi eklentinin son işlemini geri alır.
 
 ## Kurulum
 
