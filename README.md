@@ -92,7 +92,7 @@ cd /tmp && curl -fLo nefi.zip https://github.com/hznefihz/nefi-fx/releases/lates
 
 **Gerekenler:** Premiere Pro 2019 veya yenisi, Windows 10/11 ya da macOS 11 ve üstü.
 
-**Güncelleme:** Yeni sürüm çıkınca panelin üstünde **Güncelle** düğmesi belirir, yeniden kurmana gerek kalmaz.
+**Güncelleme:** Yeni sürüm çıkınca panelin üstünde **Güncelle** düğmesi belirir, yeniden kurmana gerek kalmaz. Hemen bakmak için panelin en altındaki **Güncelleme sorgula** düğmesine bas.
 
 ## Bilmen gerekenler
 
