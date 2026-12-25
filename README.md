@@ -17,8 +17,8 @@ Adım adım anlatım [aşağıda](#kurulum).
 
 | Sekme | Ne yapar |
 |---|---|
-| **Altyazı** | Konuşmayı dinler, altyazıyı yazar. Türkçe, İngilizce ve İspanyolca. Karaoke, vurgu, daktilo, neon gibi 74 görünüm var. Font, renk, kontur ve satırdaki kelime sayısı değişir; yaptığın değişiklik anında timeline'a yansır. Kendi stilini kaydedip paylaşabilirsin. Röportajda her konuşana ayrı renk verebilir. Çevirisini ikinci satır olarak ekler. Alkışı ve gülmeyi konuşma saymaz, her videonun altyazısını hatırlar. |
-| **Yazı** | Başlık, unvan, tanıtım ve açıklama için 119 animasyonlu şablon; 33'ü kutulu. Animasyonunu panelde izlersin; yazıyı, fontu, renkleri, hızı ve hareketi değiştirirsin. |
+| **Altyazı** | Konuşmayı dinler, altyazıyı yazar. Türkçe, İngilizce ve İspanyolca. Karaoke, vurgu, daktilo, neon gibi 74 görünüm var. Bilgisayarındaki bütün fontlarda arama yapabilirsin; font, renk, kontur ve satırdaki kelime sayısı değişir; yaptığın değişiklik anında timeline'a yansır. Kendi stilini kaydedip paylaşabilirsin. Röportajda her konuşana ayrı renk verebilir. Çevirisini ikinci satır olarak ekler. Alkışı ve gülmeyi konuşma saymaz, her videonun altyazısını hatırlar. |
+| **Yazı** | Başlık, unvan, tanıtım ve açıklama için 119 animasyonlu şablon; 33'ü kutulu. Animasyonunu panelde izlersin; yazıyı, fontu, renkleri, hızı ve hareketi değiştirirsin. Şablonu tutup timeline'a sürükleyebilirsin. |
 | **Kes** | İki seçeneği var. **Sessizlikler:** seçtiğin kliplerdeki sessiz yerleri keser. **Dolgu ve tekrar:** "ııı, şey, yani" gibi sözleri, kekelemeleri ve tekrar edilen cümleleri listeler, seçtiklerini keser. İstersen kesmeleri hafif yakınlaşarak gizler. |
 
 ### Müzik ve ses
