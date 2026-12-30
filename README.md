@@ -13,12 +13,13 @@ Adım adım anlatım [aşağıda](#kurulum).
 
 ## Neler yapar
 
-### Altyazı ve konuşma
+### Altyazı, yazı ve logo
 
 | Sekme | Ne yapar |
 |---|---|
-| **Altyazı** | Konuşmayı dinler, altyazıyı yazar. Türkçe, İngilizce ve İspanyolca. Karaoke, vurgu, daktilo, neon gibi 74 görünüm var. Bilgisayarındaki bütün fontlarda arama yapabilirsin; font, renk, kontur ve satırdaki kelime sayısı değişir; yaptığın değişiklik anında timeline'a yansır. Kendi stilini kaydedip paylaşabilirsin. Röportajda her konuşana ayrı renk verebilir. Çevirisini ikinci satır olarak ekler. Alkışı ve gülmeyi konuşma saymaz, her videonun altyazısını hatırlar. |
+| **Altyazı** | Konuşmayı dinler, altyazıyı yazar. Türkçe, İngilizce ve İspanyolca. Karaoke, vurgu, daktilo, neon gibi 74 görünüm var. Bilgisayarındaki bütün fontlarda arama yapabilirsin; font, renk, kontur ve satırdaki kelime sayısı değişir; altyazıyı önizlemede sürükleyip yerini ve boyutunu ayarlarsın; yaptığın değişiklik anında timeline'a yansır. Kendi stilini kaydedip paylaşabilirsin. Röportajda her konuşana ayrı renk verebilir. Çevirisini ikinci satır olarak ekler. Alkışı ve gülmeyi konuşma saymaz, her videonun altyazısını hatırlar. |
 | **Yazı** | Başlık, unvan, tanıtım ve açıklama için 119 animasyonlu şablon; 33'ü kutulu. Animasyonunu panelde izlersin; yazıyı, fontu, renkleri, hızı ve hareketi değiştirirsin. Şablonu tutup timeline'a sürükleyebilirsin. |
+| **Logolar** | Kendi logo klasörünü seçer ya da logolarını tek tek eklersin; logoları ve intro/outro videolarını listeden tutup timeline'a sürüklersin. Dosyaların bilgisayarından çıkmaz. |
 | **Kes** | İki seçeneği var. **Sessizlikler:** seçtiğin kliplerdeki sessiz yerleri keser. **Dolgu ve tekrar:** "ııı, şey, yani" gibi sözleri, kekelemeleri ve tekrar edilen cümleleri listeler, seçtiklerini keser. İstersen kesmeleri hafif yakınlaşarak gizler. |
 
 ### Müzik ve ses
