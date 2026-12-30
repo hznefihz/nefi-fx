@@ -37,7 +37,7 @@ Adım adım anlatım [aşağıda](#kurulum).
 | Sekme | Ne yapar |
 |---|---|
 | **Reels** | **Yüzü takip et:** videoyu 9:16, 4:5, 1:1, 16:9 ya da 21:9 yapar, kadraj her karede konuşan kişinin yüzüyle birlikte hareket eder. Takip edilecek yüzü kendin de seçebilirsin, anime yüzü de olur. **Kısa bölümler:** uzun konuşmadan kısa video olabilecek bölümleri önerir, seçtiklerini tek yeni sekansta aralıklı dizer. **Vurguda zoom:** sesin yükseldiği cümlelerde görüntüye yakınlaşır. |
-| **Renk** | 28 hazır görünüm ve Sony FX3 / FX30 Log çekimler için 12 görünüm. Önce ve sonrasını panelde gösterir. Otomatik düzeltir, klipleri birbirine benzetir. Lumetri Color kullanır. |
+| **Renk** | 28 hazır görünüm ve Sony FX3 / FX30 Log çekimler için 12 görünüm. Önce ve sonrasını panelde gösterir. Otomatik düzeltir, klipleri birbirine benzetir. Rengi klibin kendisine ya da üstüne konan ayar katmanına verir. Lumetri Color kullanır. |
 | **Grafik** | Hareketi seçtiğin ya da çizdiğin eğriye göre yumuşatır, Premiere'e kare kare keyframe koyar. |
 | **Sarsıntı** | Insert'leri tarar; hangisinin baştan sona temiz olduğunu, hangisinin hangi saniyelerini rahat kullanacağını gösterir. Pan, tilt ve yavaş hareketi sarsıntı saymaz. Yüksek kare hızlı titrek çekimde yavaşlatınca kurtulup kurtulmayacağını söyler. Timeline'da ya da Proje panelinde çalışır, istersen marker ve renk koyar. Listeden tutup timeline'a sürükleyebilirsin. |
 | **İndir** | YouTube'da arar, indirmeden izletir, seçtiğini indirip timeline'a koyar. YouTube, Instagram, TikTok ve X linkleriyle de çalışır. Yalnızca kullanma hakkın olan içerikleri indir. |
